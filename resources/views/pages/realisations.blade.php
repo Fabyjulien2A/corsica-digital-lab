@@ -241,6 +241,39 @@
 
             </article>
 
+
+                        <article class="portfolio-card">
+
+                <div class="portfolio-card-image">
+                    <img
+                        src="{{ asset('images/realisations/Essenza.jpg') }}"
+                        alt="Prototype de site pour un restaurateur"
+                    >
+
+                    <span class="portfolio-badge">
+                        PROTOTYPE
+                    </span>
+                </div>
+
+                <div class="portfolio-card-content">
+                    <p>SITE VITRINE</p>
+
+                    <h3>Essenza</h3>
+
+                    <span>
+                        Concept de site vitrine pensé pour les restaurateurs.
+                    </span>
+                </div>
+
+                
+                            <a href="https://magic-hotpink-termite-53.hostingersite.com/" class="portfolio-link" target="_blank" rel="noopener noreferrer">
+                Découvrir le prototype <span>→</span>
+            </a>
+
+            </article>
+
+
+
         </div>
 
     </div>
