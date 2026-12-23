@@ -160,13 +160,12 @@
                 </div>
 
                 <div class="portfolio-card-content">
-                    <p>SITE VITRINE</p>
+                    <p>SITE VITRINE · TRANSPORT PRIVÉ</p>
 
                     <h3>VTC Corse</h3>
 
                     <span>
-                        Concept de site moderne pour une activité
-                        de transport privé.
+                        Concept de site élégant dédié aux chauffeurs privés, pensé pour valoriser leurs prestations, instaurer un climat de confiance et faciliter les demandes de réservation.
                     </span>
                 </div>
 
@@ -191,13 +190,12 @@
                 </div>
 
                 <div class="portfolio-card-content">
-                    <p>SITE VITRINE</p>
+                    <p>SITE VITRINE · ARTISANAT & SERVICES</p>
 
                     <h3>Corsica Plomberie</h3>
 
                     <span>
-                        Concept de site vitrine pensé pour présenter
-                        simplement les services d'un artisan local.
+                    Concept de site professionnel dédié aux artisans, conçu pour présenter leurs prestations, rassurer les visiteurs et faciliter les demandes de devis.
                     </span>
                 </div>
 
@@ -224,13 +222,12 @@
                 </div>
 
                 <div class="portfolio-card-content">
-                    <p>SITE VITRINE</p>
+                    <p>SITE VITRINE · IMMOBILIER & CONCIERGERIE</p>
 
-                    <h3>Corsica Plomberie</h3>
+                    <h3>Azura</h3>
 
                     <span>
-                        Concept de site vitrine pensé pour présenter
-                        simplement les services d'un artisan local.
+                        Concept de site haut de gamme dédié à la location de villas de prestige et aux services de conciergerie privée.
                     </span>
                 </div>
 
@@ -256,12 +253,12 @@
                 </div>
 
                 <div class="portfolio-card-content">
-                    <p>SITE VITRINE</p>
+                    <p>SITE VITRINE · RESTAURATION</p>
 
                     <h3>Essenza</h3>
 
                     <span>
-                        Concept de site vitrine pensé pour les restaurateurs.
+                        Concept de site pour un restaurant gastronomique, associant une identité visuelle raffinée, une carte immersive et un parcours de réservation interactif.
                     </span>
                 </div>
 
