@@ -191,14 +191,15 @@
                         alt="Prototype de site pour chauffeur VTC"
                     >
 
-                    <span class="project-type">SITE VITRINE</span>
+                    <span class="project-type">SITE VITRINE · TRANSPORT PRIVÉ</span>
                 </div>
 
                 <div class="project-info">
                     <div>
                         <h3>VTC Corse</h3>
                         <p>
-                            Prototype d'un site moderne pour chauffeur privé.
+                        Concept de site élégant dédié aux chauffeurs privés, pensé pour valoriser leurs prestations, instaurer un climat de confiance et faciliter les demandes de réservation.
+
                         </p>
                     </div>
 
@@ -217,14 +218,15 @@
                         alt="Prototype de site pour artisan plombier"
                     >
 
-                    <span class="project-type">SITE VITRINE</span>
+                    <span class="project-type">SITE VITRINE · ARTISANAT & SERVICES</span>
                 </div>
 
                 <div class="project-info">
                     <div>
                         <h3>Corsica Plomberie</h3>
                         <p>
-                            Prototype de site vitrine pour un artisan local.
+                        Concept de site professionnel dédié aux artisans, conçu pour présenter leurs prestations, rassurer les visiteurs et faciliter les demandes de devis.
+
                         </p>
                     </div>
 
